@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "name": "Starter",
+    "price": "$199",
+    "period": "/month",
+    "features": [
+      "Monthly Bookkeeping",
+      "Annual Tax Filing",
+      "Email Support",
+      "Basic Reports"
+    ],
+    "buttonText": "Choose Plan",
+    "buttonStyle": "outline",
+    "popular": false
+  },
+  {
+    "id": 2,
+    "name": "Business",
+    "price": "$499",
+    "period": "/month",
+    "features": [
+      "Weekly Bookkeeping",
+      "Quarterly Tax Strategy",
+      "Priority Phone Support",
+      "CFO Dashboard",
+      "Payroll Management"
+    ],
+    "buttonText": "Choose Plan",
+    "buttonStyle": "filled",
+    "popular": true
+  },
+  {
+    "id": 3,
+    "name": "Enterprise",
+    "price": "Custom",
+    "period": "",
+    "features": [
+      "Dedicated Accounting Team",
+      "Daily Reconciliation",
+      "Audit Representation",
+      "Financial Forecasting",
+      "Custom Integrations"
+    ],
+    "buttonText": "Choose Plan",
+    "buttonStyle": "outline",
+    "popular": false
+  }
+]
